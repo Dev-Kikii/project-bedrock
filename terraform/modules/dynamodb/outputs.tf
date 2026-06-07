@@ -1,0 +1,9 @@
+output "carts_table_name" {
+  description = "DynamoDB carts table name"
+  value       = aws_dynamodb_table.carts.name
+}
+
+output "carts_table_arn" {
+  description = "DynamoDB carts table ARN"
+  value       = aws_dynamodb_table.carts.arn
+}
